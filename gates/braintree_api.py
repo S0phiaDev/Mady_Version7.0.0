@@ -295,6 +295,15 @@ def braintree_api_check(cc: str, mm: str, yy: str, cvv: str, proxy=None) -> Tupl
     return (message, False)
 
 
+def check(card_num: str, card_mon: str, card_yer: str, card_cvc: str, proxy=None) -> str:
+    """
+    Wrapper function for main.py compatibility
+    Returns just the status message (not the tuple)
+    """
+    message, success = braintree_api_check(card_num, card_mon, card_yer, card_cvc, proxy)
+    return message
+
+
 def health_check() -> bool:
     """Check if Braintree API is reachable"""
     try:

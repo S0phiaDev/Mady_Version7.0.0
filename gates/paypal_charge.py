@@ -14,12 +14,16 @@ from faker import Faker
 import time
 from gates.utilities import http_request, REQUEST_TIMEOUT
 
-# Residential proxy from environment variable
-_proxy_url = os.environ.get('RESIDENTIAL_PROXY', 'http://user_pinta:1acNvmOToR6d-country-US-state-Colorado-city-Denver@residential.ip9.io:8000')
+# Residential proxy from environment variable (REQUIRED for PayPal)
+_proxy_url = os.environ.get('RESIDENTIAL_PROXY')
+if not _proxy_url:
+    # PayPal requires residential proxy to bypass bot detection
+    _proxy_url = None  # Will use system default if not configured
+
 PAYPAL_PROXY = {
     'http': _proxy_url,
     'https': _proxy_url
-}
+} if _proxy_url else None
 
 
 def _get_form_data(us, session):

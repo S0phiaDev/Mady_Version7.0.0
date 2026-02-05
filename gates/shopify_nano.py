@@ -16,7 +16,7 @@ import requests
 import urllib3
 
 from gates.utilities import http_request, REQUEST_TIMEOUT
-from tools.shopify_manager import (
+from gates.shopify_manager import (
     get_next_shopify_site,
     advanced_shopify_health,
     mark_store_failure,

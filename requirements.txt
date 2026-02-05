@@ -1,0 +1,30 @@
+# Core Bot Framework
+python-telegram-bot>=20.0
+
+# HTTP Clients
+requests>=2.31.0
+httpx>=0.24.0
+urllib3>=2.0.0
+
+# Payment Gateway SDKs
+stripe==5.5.0
+braintree==4.20.0
+
+# Data Generation & Utilities
+faker==19.3.1
+user-agent==0.1.10
+
+# Configuration
+python-dotenv==1.0.0
+
+# Testing Framework
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+
+# Async Support
+aiohttp==3.8.5
+
+# Additional Utilities
+beautifulsoup4==4.12.2
+lxml==4.9.3

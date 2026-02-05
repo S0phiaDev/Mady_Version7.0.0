@@ -1,0 +1,71 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.wheel
+
+# Virtual Environments
+venv/
+venv_local/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Credentials & Keys
+scraped_keys.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# Temporary Files
+*.tmp
+*.bak
+*.cache
+
+# Archives (keep source, not archives)
+*.zip
+*.tar.gz
+*.rar
+
+# OS Files
+Thumbs.db
+.DS_Store

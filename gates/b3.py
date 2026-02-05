@@ -7,7 +7,8 @@ import re
 from faker import Faker
 from bs4 import BeautifulSoup
 from html import unescape
-from proxy_manager import get_proxy_dict
+# Note: proxy_manager module not found - using gates.utilities.parse_proxy instead
+from gates.utilities import parse_proxy
 
 fake = Faker()
 

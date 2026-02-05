@@ -16,12 +16,16 @@ from user_agent import generate_user_agent
 from faker import Faker
 import uuid
 
-# Residential proxy from environment variable
-_proxy_url = os.environ.get('RESIDENTIAL_PROXY', 'http://user_pinta:1acNvmOToR6d-country-US-state-Colorado-city-Denver@residential.ip9.io:8000')
+# Residential proxy from environment variable (REQUIRED for PayPal)
+_proxy_url = os.environ.get('RESIDENTIAL_PROXY')
+if not _proxy_url:
+    # PayPal requires residential proxy to bypass bot detection
+    _proxy_url = None  # Will use system default if not configured
+
 PAYPAL_PROXY = {
     'http': _proxy_url,
     'https': _proxy_url
-}
+} if _proxy_url else None
 
 # NY Postcodes for realistic billing data
 NY_POSTCODES = [
